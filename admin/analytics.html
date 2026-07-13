@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics & BI Reports | Shiva Ji Hospital Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a class="d-flex align-items-center gap-2 text-decoration-none" href="../index.html">
+          <div class="hospital-logo-icon" style="width: 36px; height: 36px;"><i class="fa-solid fa-staff-snake"></i></div>
+          <span class="fw-extrabold fs-6 text-dark">SHIVA JI ADMIN</span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-nav-title">MANAGEMENT DESK</div>
+        <a href="dashboard.html" class="sidebar-link"><i class="fa-solid fa-gauge-high"></i> Dashboard Overview</a>
+        <a href="doctors.html" class="sidebar-link"><i class="fa-solid fa-user-doctor"></i> Doctor Management</a>
+        <a href="patients.html" class="sidebar-link"><i class="fa-solid fa-bed-pulse"></i> Patient Management</a>
+        <a href="appointments.html" class="sidebar-link"><i class="fa-solid fa-calendar-check"></i> Appointment Queue</a>
+
+        <div class="sidebar-nav-title">REPORTING & CONFIG</div>
+        <a href="analytics.html" class="sidebar-link active"><i class="fa-solid fa-chart-pie"></i> Analytics & BI</a>
+        <a href="reports.html" class="sidebar-link"><i class="fa-solid fa-file-invoice"></i> Financial Reports</a>
+        <a href="seo.html" class="sidebar-link"><i class="fa-solid fa-magnifying-glass-chart"></i> SEO Settings</a>
+        <a href="settings.html" class="sidebar-link"><i class="fa-solid fa-gear"></i> System Settings</a>
+        <a href="../index.html" class="sidebar-link text-primary mt-3"><i class="fa-solid fa-globe"></i> View Website</a>
+      </nav>
+    </aside>
+
+    <div class="dashboard-main">
+      <div class="dashboard-topbar">
+        <div>
+          <h5 class="fw-bold mb-0">Hospital Business Intelligence & Analytics</h5>
+          <small class="text-muted">Real-time clinical performance metrics and department revenue breakdown</small>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+        <div class="row g-4 mb-4">
+          <div class="col-lg-6">
+            <div class="card border-0 rounded-4 shadow-sm p-4 h-100">
+              <h5 class="fw-bold mb-3">Monthly Revenue Trend (₹ Lakhs)</h5>
+              <div style="height: 280px;">
+                <canvas id="revenueAnalyticsChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card border-0 rounded-4 shadow-sm p-4 h-100">
+              <h5 class="fw-bold mb-3">Patient Satisfaction Rating Breakdown</h5>
+              <div style="height: 280px;">
+                <canvas id="satisfactionChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Revenue Chart
+      const revCtx = document.getElementById("revenueAnalyticsChart");
+      if (revCtx) {
+        new Chart(revCtx, {
+          type: "bar",
+          data: {
+            labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul"],
+            datasets: [{
+              label: "Revenue (₹ Lakhs)",
+              data: [65.4, 68.2, 71.0, 74.5, 78.1, 81.2, 85.4],
+              backgroundColor: "#088395",
+              borderRadius: 6
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false
+          }
+        });
+      }
+
+      // Satisfaction chart
+      const satCtx = document.getElementById("satisfactionChart");
+      if (satCtx) {
+        new Chart(satCtx, {
+          type: "doughnut",
+          data: {
+            labels: ["5 Star Excellent", "4 Star Good", "3 Star Average"],
+            datasets: [{
+              data: [82, 14, 4],
+              backgroundColor: ["#10b981", "#088395", "#f59e0b"]
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

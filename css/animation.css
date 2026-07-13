@@ -1,0 +1,56 @@
+/* Animations & Micro-Interactions for Shiva Ji Hospital */
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(8, 131, 149, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(8, 131, 149, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(8, 131, 149, 0);
+  }
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.15); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.15); }
+  70% { transform: scale(1); }
+}
+
+@keyframes floatOrb {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s infinite;
+}
+
+.animate-heartbeat {
+  animation: heartBeat 1.8s infinite;
+}
+
+.animate-float {
+  animation: floatOrb 4s ease-in-out infinite;
+}
+
+/* Reveal on scroll */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.active {
+  opacity: 1;
+  transform: translateY(0);
+}

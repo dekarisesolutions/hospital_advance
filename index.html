@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shiva Ji Hospital | Advanced Multi-Speciality Healthcare & Robotic Surgery Center</title>
+  <meta name="description" content="Shiva Ji Hospital — Premier JCI & NABH Accredited Multi-Speciality Medical Institute. Delivering world-class cardiac care, robotic surgery, oncology, and 24x7 emergency trauma services.">
+  <meta name="keywords" content="Shiva Ji Hospital, Multi-Speciality Hospital, Robotic Surgery, Cardiology, Oncology, Best Hospital India, Emergency Healthcare">
+  <meta property="og:title" content="Shiva Ji Hospital | World-Class Healthcare Institute">
+  <meta property="og:description" content="Enterprise multi-speciality medical center offering cutting-edge robotic surgery, cardiology, oncology, and 24/7 ICU trauma care.">
+  <meta property="og:type" content="website">
+
+  <!-- Schema.org Medical Organization JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalOrganization",
+    "name": "Shiva Ji Hospital",
+    "alternateName": "SJH Advanced Healthcare Institute",
+    "url": "https://www.shivajihospital.org",
+    "logo": "https://www.shivajihospital.org/assets/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-1800-419-1080",
+      "contactType": "Emergency Services",
+      "areaServed": "IN",
+      "availableLanguage": ["English", "Hindi"]
+    },
+    "medicalSpecialty": ["Cardiovascular", "Oncologic", "Neurologic", "Orthopedic", "Pediatric"]
+  }
+  </script>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Custom Design System CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+  <!-- =========================================
+       EMERGENCY TOP BAR
+  ========================================= -->
+  <div class="emergency-topbar">
+    <div class="container d-flex justify-content-between align-items-center flex-nowrap py-1">
+      <!-- Left side -->
+      <div class="d-flex align-items-center gap-2 text-nowrap overflow-hidden">
+        <span class="emergency-badge mb-0"><i class="fa-solid fa-truck-medical me-1"></i> 24x7 Emergency</span>
+        <span class="d-none d-md-inline"><i class="fa-solid fa-phone-volume text-warning me-1"></i> Ambulance Helpline: <strong>1066 / +91 98765 43210</strong></span>
+        <span class="d-inline d-md-none small"><i class="fa-solid fa-phone-volume text-warning me-1"></i> <strong>1066</strong></span>
+        <span class="d-none d-xl-inline ms-3"><i class="fa-solid fa-droplet text-danger me-1"></i> Blood Bank: <strong>+91 1800 419 1080</strong></span>
+      </div>
+      <!-- Right side -->
+      <div class="d-flex align-items-center gap-2 gap-lg-3 text-nowrap flex-shrink-0">
+        <a href="appointment.html" class="text-white text-decoration-none fw-semibold d-none d-lg-inline"><i class="fa-solid fa-calendar-check me-1"></i> Book Appointment</a>
+        <span class="text-white-50 d-none d-lg-inline">|</span>
+        <a href="login.html" class="text-white text-decoration-none d-none d-lg-inline"><i class="fa-solid fa-user-shield me-1"></i> Patient Portal</a>
+        <span class="text-white-50 d-none d-lg-inline">|</span>
+        <a href="admin/dashboard.html" class="badge bg-warning text-dark text-decoration-none px-2 py-1"><i class="fa-solid fa-chart-line me-1"></i> Admin Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       STICKY LUXURY HEADER & NAVIGATION
+  ========================================= -->
+  <header class="main-header">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+          <div class="hospital-logo-icon">
+            <i class="fa-solid fa-staff-snake"></i>
+          </div>
+          <div>
+            <div class="hospital-name">SHIVA JI HOSPITAL</div>
+            <div class="hospital-tagline">Advanced Healthcare & Robotic Institute</div>
+          </div>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+          <i class="fa-solid fa-bars-staggered fs-3 text-primary"></i>
+        </button>
+
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav mx-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <!-- Mega Menu Dropdown -->
+            <li class="nav-item dropdown mega-menu-dropdown">
+              <a class="nav-link dropdown-toggle" href="departments.html" data-bs-toggle="dropdown">
+                Specialities
+              </a>
+              <div class="dropdown-menu mega-menu border-0 shadow-lg">
+                <div class="container">
+                  <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                      <div class="mega-menu-title">Surgical Specialties</div>
+                      <a href="department-details.html" class="mega-menu-item"><i class="fa-solid fa-heart-pulse"></i> Cardiac Surgery & Cath Lab</a>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-robot"></i> Advanced Robotic Surgery</a>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-bone"></i> Joint Replacement & Orthopedics</a>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-brain"></i> Functional Neurosurgery</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                      <div class="mega-menu-title">Medical Specialties</div>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-ribbon"></i> Comprehensive Oncology</a>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-kidneys"></i> Renal Transplant & Nephrology</a>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-stomach"></i> Surgical Gastroenterology</a>
+                      <a href="departments.html" class="mega-menu-item"><i class="fa-solid fa-baby"></i> Pediatrics & Neonatal ICU</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                      <div class="mega-menu-title">Patient Resources</div>
+                      <a href="doctors.html" class="mega-menu-item"><i class="fa-solid fa-user-doctor"></i> Find a Doctor / Specialist</a>
+                      <a href="packages.html" class="mega-menu-item"><i class="fa-solid fa-notes-medical"></i> Master Health Checkups</a>
+                      <a href="gallery.html" class="mega-menu-item"><i class="fa-solid fa-camera-retro"></i> Hospital Virtual Tour</a>
+                      <a href="testimonials.html" class="mega-menu-item"><i class="fa-solid fa-quote-left"></i> Patient Recovery Stories</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                      <div class="p-4 rounded-4 bg-primary text-white h-100 d-flex flex-column justify-content-between" style="background: linear-gradient(135deg, #0a4e8a, #088395);">
+                        <div>
+                          <span class="badge bg-warning text-dark mb-2">Instant OPD Booking</span>
+                          <h6 class="fw-bold mb-2">Need a Second Clinical Opinion?</h6>
+                          <p class="small text-white-50 mb-0">Our multidisciplinary tumor board & cardiac specialists are available for immediate consultation.</p>
+                        </div>
+                        <a href="appointment.html" class="btn btn-sm btn-light text-primary fw-bold mt-3 rounded-pill">Book Consultation <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="doctors.html">Doctors</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="packages.html">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Action Buttons -->
+          <div class="d-flex align-items-center gap-2 nav-action-buttons">
+            <button class="btn btn-outline-secondary rounded-circle" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" title="Search Hospital">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <button class="btn btn-outline-secondary rounded-circle" id="themeToggleBtn" title="Toggle Theme">
+              <i class="fa-solid fa-moon text-primary"></i>
+            </button>
+            <a href="appointment.html" class="btn btn-medical-primary">
+              <i class="fa-solid fa-calendar-check me-2"></i>Book Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================================
+       HERO BANNER SECTION
+  ========================================= -->
+  <section class="hero-section py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="hero-card-glass">
+            <span class="hero-trust-badge">
+              <i class="fa-solid fa-shield-halved"></i> JCI & NABH Accredited Multi-Speciality Hospital
+            </span>
+            <h1 class="display-4 fw-extrabold mb-3">
+              Healing with <span class="text-primary">Compassion</span>, Powered by <span class="text-info">Advanced Robotics</span>
+            </h1>
+            <p class="lead text-muted mb-4">
+              Shiva Ji Hospital delivers international standards of medical excellence with over 150+ super specialists, 24x7 trauma resuscitation, minimally invasive cardiac suites, and 4th-Gen Da Vinci surgical robotics.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="appointment.html" class="btn btn-medical-primary btn-lg">
+                <i class="fa-solid fa-calendar-plus me-2"></i>Online Appointment Wizard
+              </a>
+              <a href="departments.html" class="btn btn-outline-medical btn-lg">
+                Explore 16+ Specialities
+              </a>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-4 mt-5 pt-3 border-top">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-circle-check text-success fs-5"></i>
+                <span class="fw-semibold small">Cashless Insurance with 45+ TPAs</span>
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-circle-check text-success fs-5"></i>
+                <span class="fw-semibold small">Zero-Infection Modular OTs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=800&q=80" alt="Shiva Ji Hospital Surgical Team" class="img-fluid rounded-5 shadow-lg position-relative z-2 border border-4 border-white">
+            <div class="position-absolute bottom-0 start-0 mb-3 ms-3 z-3 bg-white p-3 rounded-4 shadow d-flex align-items-center gap-3">
+              <div class="fs-2 text-primary"><i class="fa-solid fa-award"></i></div>
+              <div class="text-start">
+                <div class="fw-bold text-dark">Ranked #1 Super Speciality</div>
+                <small class="text-muted">Global Healthcare Leadership Award</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       QUICK BOOKING APPOINTMENT BAR
+  ========================================= -->
+  <div class="container">
+    <div class="quick-booking-bar">
+      <form action="appointment.html" method="get" class="row g-3 align-items-end">
+        <div class="col-lg-3 col-md-6">
+          <label class="form-label small fw-bold text-uppercase text-muted">Select Speciality</label>
+          <select class="form-select border-0 bg-light py-2" name="dept">
+            <option value="cardiology">Cardiology & Cardiac Surgery</option>
+            <option value="oncology">Comprehensive Oncology</option>
+            <option value="orthopedics">Orthopedics & Joint Replacement</option>
+            <option value="neurology">Neurosurgery & Stroke Unit</option>
+            <option value="pediatrics">Pediatrics & Neonatal Care</option>
+          </select>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <label class="form-label small fw-bold text-uppercase text-muted">Doctor Preference</label>
+          <select class="form-select border-0 bg-light py-2" name="doctor">
+            <option value="any">Any Available Senior Specialist</option>
+            <option value="dr-shiva">Dr. Rajeshwar Prasad Shiva (Cardiology)</option>
+            <option value="dr-sinha">Dr. Vikramaditya Sinha (Oncology)</option>
+            <option value="dr-mahajan">Dr. Arvind Mahajan (Orthopedics)</option>
+          </select>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <label class="form-label small fw-bold text-uppercase text-muted">Preferred Date</label>
+          <input type="date" class="form-control border-0 bg-light py-2" value="2026-07-14">
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <button type="submit" class="btn btn-medical-accent w-100 py-2">
+            <i class="fa-solid fa-magnifying-glass me-2"></i>Check Slot & Book
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================
+       ANIMATED HOSPITAL STATISTICS
+  ========================================= -->
+  <section class="py-5 my-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card-luxury">
+            <div class="stat-number"><span class="counter-val" data-target="45000">0</span>+</div>
+            <h6 class="fw-bold mt-2 mb-1">Happy Patients Cured</h6>
+            <p class="small text-muted mb-0">Across 28 states & 14 nations</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card-luxury">
+            <div class="stat-number"><span class="counter-val" data-target="150">0</span>+</div>
+            <h6 class="fw-bold mt-2 mb-1">Super Specialists</h6>
+            <p class="small text-muted mb-0">Trained at AIIMS, Harvard & Mayo</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card-luxury">
+            <div class="stat-number">99.4%</div>
+            <h6 class="fw-bold mt-2 mb-1">Cardiac Surgical Success</h6>
+            <p class="small text-muted mb-0">High-risk bypass & TAVR surgeries</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="stat-card-luxury">
+            <div class="stat-number"><span class="counter-val" data-target="12">0</span>+</div>
+            <h6 class="fw-bold mt-2 mb-1">Modular Robotic OTs</h6>
+            <p class="small text-muted mb-0">HEPA filtered laminar airflow</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       CENTRES OF EXCELLENCE GRID
+  ========================================= -->
+  <section class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-5">
+        <div>
+          <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold mb-2">CLINICAL LEADERSHIP</span>
+          <h2 class="fw-extrabold display-6">Centres of Excellence</h2>
+        </div>
+        <a href="departments.html" class="btn btn-outline-medical d-none d-md-inline-block">View All 16 Departments <i class="fa-solid fa-arrow-right ms-2"></i></a>
+      </div>
+
+      <div class="row g-4">
+        <!-- Cardiology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="speciality-card">
+            <div class="speciality-icon-wrap">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Cardiology & Cardiac Surgery</h4>
+            <p class="text-muted small mb-4">
+              Pioneering interventional cardiology, beating-heart bypass surgeries, pacemaker implantation, and 24x7 emergency angioplasty.
+            </p>
+            <a href="department-details.html" class="fw-bold text-primary">Explore Heart Center <i class="fa-solid fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- Oncology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="speciality-card">
+            <div class="speciality-icon-wrap">
+              <i class="fa-solid fa-ribbon"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Comprehensive Oncology</h4>
+            <p class="text-muted small mb-4">
+              TrueHope Multidisciplinary Cancer Center with TrueBeam Radiation, targeted chemotherapy, immuno-oncology, and tumor board review.
+            </p>
+            <a href="departments.html" class="fw-bold text-primary">Explore Cancer Care <i class="fa-solid fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- Robotic Surgery -->
+        <div class="col-lg-4 col-md-6">
+          <div class="speciality-card">
+            <div class="speciality-icon-wrap">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Advanced Robotic Surgery</h4>
+            <p class="text-muted small mb-4">
+              4th-Gen Da Vinci Xi robotic surgery offering sub-millimeter precision, faster recovery, minimal pain, and virtually scarless healing.
+            </p>
+            <a href="departments.html" class="fw-bold text-primary">Explore Robotic Surgery <i class="fa-solid fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- Orthopedics -->
+        <div class="col-lg-4 col-md-6">
+          <div class="speciality-card">
+            <div class="speciality-icon-wrap">
+              <i class="fa-solid fa-bone"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Orthopedics & Joint Replacement</h4>
+            <p class="text-muted small mb-4">
+              Mako Robotic Knee & Hip replacement, arthroscopic sports injuries treatment, spinal fusion, and severe trauma reconstruction.
+            </p>
+            <a href="departments.html" class="fw-bold text-primary">Explore Orthopedics <i class="fa-solid fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- Neurology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="speciality-card">
+            <div class="speciality-icon-wrap">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Neurosciences & Stroke Unit</h4>
+            <p class="text-muted small mb-4">
+              Golden-Hour Thrombolysis stroke protocol, deep brain stimulation (DBS), aneurysm coiling, and complex brain tumor micro-neurosurgery.
+            </p>
+            <a href="departments.html" class="fw-bold text-primary">Explore Neurosciences <i class="fa-solid fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <!-- Nephrology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="speciality-card">
+            <div class="speciality-icon-wrap">
+              <i class="fa-solid fa-kidneys"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Renal Sciences & Transplant</h4>
+            <p class="text-muted small mb-4">
+              NABH accredited Kidney Transplant Center, 24-station hemodialysis unit, CRRT therapy, and laparoscopic living-donor surgery.
+            </p>
+            <a href="departments.html" class="fw-bold text-primary">Explore Renal Sciences <i class="fa-solid fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FEATURED DOCTORS SHOWCASE
+  ========================================= -->
+  <section class="py-5 bg-subtle">
+    <div class="container py-4">
+      <div class="text-center max-w-2xl mx-auto mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold mb-2">WORLD-CLASS EXPERTISE</span>
+        <h2 class="fw-extrabold display-6">Meet Our Super Specialists</h2>
+        <p class="text-muted">Distinguished medical leaders committed to clinical excellence and compassionate personalized treatment.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Dr 1 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <span class="doctor-exp-badge">24+ Yrs Exp</span>
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Rajeshwar Prasad Shiva">
+            </div>
+            <div class="p-4 text-center">
+              <h5 class="fw-bold mb-1"><a href="doctor-profile.html">Dr. Rajeshwar Prasad Shiva</a></h5>
+              <span class="badge bg-info bg-opacity-10 text-info mb-3">Director - Interventional Cardiology</span>
+              <p class="small text-muted mb-4">Over 15,000 successful coronary angioplasties and complex TAVR procedures.</p>
+              <a href="appointment.html?doc=Dr.+Rajeshwar+Prasad+Shiva" class="btn btn-sm btn-medical-primary w-100">
+                Book Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Dr 2 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <span class="doctor-exp-badge">22+ Yrs Exp</span>
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80" alt="Dr. Meenakshi Sundaram">
+            </div>
+            <div class="p-4 text-center">
+              <h5 class="fw-bold mb-1">Dr. Meenakshi Sundaram</h5>
+              <span class="badge bg-info bg-opacity-10 text-info mb-3">Senior Consultant - Electrophysiology</span>
+              <p class="small text-muted mb-4">Specialist in arrhythmia management, pacemaker implants & pediatric cardiac care.</p>
+              <a href="appointment.html?doc=Dr.+Meenakshi+Sundaram" class="btn btn-sm btn-medical-primary w-100">
+                Book Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Dr 3 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <span class="doctor-exp-badge">20+ Yrs Exp</span>
+              <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Dr. Vikramaditya Sinha">
+            </div>
+            <div class="p-4 text-center">
+              <h5 class="fw-bold mb-1">Dr. Vikramaditya Sinha</h5>
+              <span class="badge bg-info bg-opacity-10 text-info mb-3">Chairman - Surgical Oncology</span>
+              <p class="small text-muted mb-4">Pioneer in organ-preserving minimally invasive oncology & robotic resections.</p>
+              <a href="appointment.html?doc=Dr.+Vikramaditya+Sinha" class="btn btn-sm btn-medical-primary w-100">
+                Book Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Dr 4 -->
+        <div class="col-lg-3 col-md-6">
+          <div class="doctor-card">
+            <div class="doctor-img-wrap">
+              <span class="doctor-exp-badge">19+ Yrs Exp</span>
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Dr. Arvind Mahajan">
+            </div>
+            <div class="p-4 text-center">
+              <h5 class="fw-bold mb-1">Dr. Arvind Mahajan</h5>
+              <span class="badge bg-info bg-opacity-10 text-info mb-3">Chief - Robotic Joint Replacement</span>
+              <p class="small text-muted mb-4">Internationally acclaimed orthopedic surgeon specializing in Mako robotic knee surgery.</p>
+              <a href="appointment.html?doc=Dr.+Arvind+Mahajan" class="btn btn-sm btn-medical-primary w-100">
+                Book Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="doctors.html" class="btn btn-outline-medical px-5">View All 150+ Doctors & Specialists</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       PREVENTIVE HEALTH PACKAGES
+  ========================================= -->
+  <section class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="badge bg-success bg-opacity-10 text-success px-3 py-2 rounded-pill fw-semibold mb-2">PREVENTIVE CARE</span>
+        <h2 class="fw-extrabold display-6">Comprehensive Health Checkup Packages</h2>
+        <p class="text-muted">Early diagnosis saves lives. Choose a master health screening tailored to your age and lifestyle.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Package 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border rounded-4 shadow-sm p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge bg-primary mb-3">Essential screening</span>
+              <h4 class="fw-bold">Executive Healthy Heart Checkup</h4>
+              <p class="text-muted small">Ideal for professionals aged 30+ to assess cardiovascular risk factors.</p>
+              <div class="my-3">
+                <span class="fs-2 fw-extrabold text-primary">₹2,999</span>
+                <span class="text-muted text-decoration-line-through ms-2">₹5,500</span>
+              </div>
+              <hr>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Complete Blood Count (CBC) & Lipid Profile</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> ECG & 2D Color Doppler Echo</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Treadmill Stress Test (TMT)</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Senior Cardiologist Consultation</li>
+              </ul>
+            </div>
+            <a href="appointment.html?package=Healthy+Heart" class="btn btn-outline-medical w-100">Book Package Online</a>
+          </div>
+        </div>
+
+        <!-- Package 2 Featured -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-2 border-primary rounded-4 shadow p-4 d-flex flex-column justify-content-between position-relative">
+            <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-3">MOST POPULAR</span>
+            <div>
+              <span class="badge bg-primary mb-3">Complete Body Audit</span>
+              <h4 class="fw-bold">Full Body Master Wellness</h4>
+              <p class="text-muted small">Comprehensive 78-parameter total health evaluation for men & women.</p>
+              <div class="my-3">
+                <span class="fs-2 fw-extrabold text-primary">₹4,999</span>
+                <span class="text-muted text-decoration-line-through ms-2">₹9,500</span>
+              </div>
+              <hr>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Liver, Kidney, Thyroid & Diabetic Markers</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Vitamin D3 & B12 Screening</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Whole Abdomen Ultrasound & Chest X-Ray</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Diet & Nutrition + Physician Consultation</li>
+              </ul>
+            </div>
+            <a href="appointment.html?package=Master+Wellness" class="btn btn-medical-primary w-100">Book Package Online</a>
+          </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border rounded-4 shadow-sm p-4 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge bg-primary mb-3">Senior Citizens</span>
+              <h4 class="fw-bold">Senior Golden Care (Age 60+)</h4>
+              <p class="text-muted small">Specialized screening focusing on bone density, cardiac health, and vision.</p>
+              <div class="my-3">
+                <span class="fs-2 fw-extrabold text-primary">₹5,499</span>
+                <span class="text-muted text-decoration-line-through ms-2">₹11,000</span>
+              </div>
+              <hr>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Comprehensive Cardiac & Renal Panel</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> DEXA Bone Mineral Density Scan</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Complete Eye & Audiometry Checkup</li>
+                <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Geriatric Specialist Consultation</li>
+              </ul>
+            </div>
+            <a href="appointment.html?package=Senior+Golden+Care" class="btn btn-outline-medical w-100">Book Package Online</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="packages.html" class="fw-bold text-primary">Compare All 12 Health Packages & Diagnostic Tests <i class="fa-solid fa-arrow-right ms-1"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       ADVANCED TECHNOLOGY & INFRASTRUCTURE
+  ========================================= -->
+  <section class="py-5 bg-subtle">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold mb-2">PIONEERING MEDICAL TECH</span>
+          <h2 class="fw-extrabold display-6 mb-3">World-Class Diagnostic & Surgical Technology</h2>
+          <p class="text-muted mb-4">
+            Shiva Ji Hospital invests continuously in next-generation medical technology to ensure unmatched precision, shorter hospital stays, and superior clinical outcomes.
+          </p>
+          <div class="row g-4">
+            <div class="col-sm-6">
+              <div class="d-flex gap-3">
+                <div class="fs-3 text-primary"><i class="fa-solid fa-robot"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Da Vinci Xi Surgical Robot</h6>
+                  <p class="small text-muted mb-0">Sub-millimeter 3D HD visualization for minimally invasive surgeries.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex gap-3">
+                <div class="fs-3 text-primary"><i class="fa-solid fa-x-ray"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">3-Tesla Digital MRI & 512 CT</h6>
+                  <p class="small text-muted mb-0">Ultra-fast imaging with AI-assisted tumor detection.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex gap-3">
+                <div class="fs-3 text-primary"><i class="fa-solid fa-heart-pulse"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Bi-Plane Cath Lab</h6>
+                  <p class="small text-muted mb-0">Zero-contrast coronary stenting & electrophysiology mapping.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex gap-3">
+                <div class="fs-3 text-primary"><i class="fa-solid fa-bed-pulse"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">24x7 Critical Care ICU</h6>
+                  <p class="small text-muted mb-0">1:1 dedicated nursing with advanced ECMO & CRRT life support.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=500&q=80" class="img-fluid rounded-4 shadow" alt="Hospital Operating Suite">
+            </div>
+            <div class="col-6 mt-4">
+              <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=500&q=80" class="img-fluid rounded-4 shadow" alt="Robotic Surgical Technology">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       INSURANCE & TPA PARTNERS
+  ========================================= -->
+  <section class="py-5">
+    <div class="container text-center py-3">
+      <h6 class="text-uppercase text-muted fw-bold letter-spacing-1 mb-4">Empanelled with 45+ Leading Insurance TPAs for Cashless Hospitalization</h6>
+      <div class="row justify-content-center align-items-center g-4 opacity-75">
+        <div class="col-6 col-md-2 fw-extrabold fs-5 text-dark">STAR HEALTH</div>
+        <div class="col-6 col-md-2 fw-extrabold fs-5 text-dark">HDFC ERGO</div>
+        <div class="col-6 col-md-2 fw-extrabold fs-5 text-dark">ICICI LOMBARD</div>
+        <div class="col-6 col-md-2 fw-extrabold fs-5 text-dark">NIVA BUPA</div>
+        <div class="col-6 col-md-2 fw-extrabold fs-5 text-dark">BAJAJ ALLIANZ</div>
+        <div class="col-6 col-md-2 fw-extrabold fs-5 text-dark">CGHS / ECHS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       PATIENT TESTIMONIALS
+  ========================================= -->
+  <section class="py-5 bg-subtle">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold mb-2">PATIENT STORIES</span>
+        <h2 class="fw-extrabold display-6">Inspiring Stories of Hope & Healing</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 rounded-4 shadow-sm p-4">
+            <div class="text-warning mb-3">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-muted fst-italic mb-4">
+              "When my father suffered a massive cardiac arrest at midnight, Shiva Ji Hospital's emergency cath lab team performed primary angioplasty within 18 minutes. Dr. Shiva saved my father's life."
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar bg-primary text-white rounded-circle p-2 px-3 fw-bold">R</div>
+              <div>
+                <h6 class="fw-bold mb-0">Rakesh Sharma</h6>
+                <small class="text-muted">Cardiac Angioplasty Patient Family</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 rounded-4 shadow-sm p-4">
+            <div class="text-warning mb-3">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-muted fst-italic mb-4">
+              "I underwent robotic knee replacement under Dr. Arvind Mahajan. I was walking on day two with minimal pain. The nursing staff and luxury private room felt like a 5-star hotel."
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar bg-success text-white rounded-circle p-2 px-3 fw-bold">S</div>
+              <div>
+                <h6 class="fw-bold mb-0">Sunita Devi (Age 64)</h6>
+                <small class="text-muted">Robotic Joint Replacement Patient</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="card h-100 border-0 rounded-4 shadow-sm p-4">
+            <div class="text-warning mb-3">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-muted fst-italic mb-4">
+              "The multidisciplinary oncology board at Shiva Ji Hospital guided us through every step of cancer treatment. We are eternally grateful to the entire team for giving my wife a second chance at life."
+            </p>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar bg-info text-white rounded-circle p-2 px-3 fw-bold">A</div>
+              <div>
+                <h6 class="fw-bold mb-0">Anand Verma</h6>
+                <small class="text-muted">Oncology Survivor Family</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       NEWSLETTER & EMERGENCY CALL-OUT
+  ========================================= -->
+  <section class="py-5">
+    <div class="container">
+      <div class="p-5 rounded-5 text-white" style="background: linear-gradient(135deg, #0a3150, #088395);">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <h2 class="fw-extrabold mb-2">Need Urgent Medical Assistance?</h2>
+            <p class="text-white-50 mb-0">Our Level-1 Emergency & Trauma Resuscitation team is on standby 24 hours a day with advanced ACLS equipped cardiac ambulances.</p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="tel:1066" class="btn btn-warning btn-lg fw-bold rounded-pill px-4 py-3 shadow me-2">
+              <i class="fa-solid fa-phone-volume me-2"></i>Call Emergency 1066
+            </a>
+            <a href="appointment.html" class="btn btn-outline-light btn-lg rounded-pill px-4 py-3">
+              Book Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       LUXURY FOOTER
+  ========================================= -->
+  <footer class="hospital-footer">
+    <div class="container">
+      <div class="row g-5 mb-5">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="hospital-logo-icon">
+              <i class="fa-solid fa-staff-snake"></i>
+            </div>
+            <span class="text-white fw-bold fs-4">SHIVA JI HOSPITAL</span>
+          </div>
+          <p class="small text-muted mb-4">
+            Shiva Ji Hospital is an enterprise-level, JCI & NABH accredited tertiary healthcare institute dedicated to compassionate patient care, cutting-edge surgical robotics, and medical education.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-secondary rounded-circle"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <div class="footer-heading">Centres of Excellence</div>
+          <a href="department-details.html" class="footer-link">Cardiac Sciences</a>
+          <a href="departments.html" class="footer-link">Surgical Oncology</a>
+          <a href="departments.html" class="footer-link">Robotic Surgery</a>
+          <a href="departments.html" class="footer-link">Orthopedics & Spine</a>
+          <a href="departments.html" class="footer-link">Neurosciences</a>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <div class="footer-heading">Patient Portals</div>
+          <a href="appointment.html" class="footer-link">Book Appointment</a>
+          <a href="login.html" class="footer-link">Patient Dashboard</a>
+          <a href="packages.html" class="footer-link">Health Checkups</a>
+          <a href="testimonials.html" class="footer-link">Patient Stories</a>
+          <a href="faq.html" class="footer-link">Insurance & FAQs</a>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <div class="footer-heading">Hospital Location & Contact</div>
+          <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-primary me-2"></i> Shiva Ji Health City, Expressway Road, Sector 62, New Delhi — 110001</p>
+          <p class="small text-muted mb-2"><i class="fa-solid fa-phone text-primary me-2"></i> Emergency Helpline: +91 1800 419 1080</p>
+          <p class="small text-muted mb-3"><i class="fa-solid fa-envelope text-primary me-2"></i> info@shivajihospital.org</p>
+          <div class="p-3 rounded-3 bg-dark border border-secondary">
+            <small class="text-white-50 d-block mb-2">Subscribe to Shiva Ji Health Bulletin</small>
+            <div class="input-group">
+              <input type="email" class="form-control form-control-sm bg-transparent text-white border-secondary" placeholder="Enter patient email">
+              <button class="btn btn-sm btn-primary">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-secondary opacity-25">
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center pt-3 small">
+        <div>
+          © 2026 Shiva Ji Hospital Healthcare Enterprise. All rights reserved. (Demo Package ₹39,999+)
+        </div>
+        <div class="d-flex gap-4">
+          <a href="admin/dashboard.html" class="text-warning fw-bold">Admin Portal Demo</a>
+          <a href="login.html" class="text-muted">Patient Portal</a>
+          <a href="contact.html" class="text-muted">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       SEARCH MODAL
+  ========================================= -->
+  <div class="modal fade" id="searchModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 shadow-lg p-3">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold">Search Shiva Ji Hospital Directory</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="input-group input-group-lg mb-3">
+            <span class="input-group-text bg-light border-0"><i class="fa-solid fa-magnifying-glass text-primary"></i></span>
+            <input type="text" id="globalSearchInput" class="form-control bg-light border-0" placeholder="Search by Speciality, Doctor Name, Package or Treatment...">
+          </div>
+          <div id="globalSearchResults" class="list-group list-group-flush">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       FLOATING CALL & WHATSAPP WIDGETS
+  ========================================= -->
+  <div class="floating-widgets">
+    <a href="https://wa.me/919876543210?text=Hello%20Shiva%20Ji%20Hospital,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="float-btn float-whatsapp" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="float-label">WhatsApp Desk</span>
+    </a>
+    <a href="tel:1066" class="float-btn float-call" title="Emergency Ambulance 1066">
+      <i class="fa-solid fa-phone-volume"></i>
+      <span class="float-label">Emergency 1066</span>
+    </a>
+  </div>
+
+  <!-- JS Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/animation.js"></script>
+</body>
+</html>

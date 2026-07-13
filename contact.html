@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & Emergency Hotlines | Shiva Ji Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="emergency-topbar">
+    <div class="container d-flex justify-content-between">
+      <div><span class="emergency-badge">24X7 EMERGENCY</span> Ambulance Helpline: <strong>1066 / +91 98765 43210</strong></div>
+      <div><a href="appointment.html" class="text-white text-decoration-none">Book Consultation</a></div>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+          <div class="hospital-logo-icon"><i class="fa-solid fa-staff-snake"></i></div>
+          <div>
+            <div class="hospital-name">SHIVA JI HOSPITAL</div>
+            <div class="hospital-tagline">Contact & Emergency</div>
+          </div>
+        </a>
+        <a href="index.html" class="btn btn-outline-medical btn-sm">Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="py-5 bg-subtle text-center">
+    <div class="container py-3">
+      <h1 class="display-5 fw-extrabold mb-3">Get in Touch / Emergency Hotlines</h1>
+      <p class="text-muted">Our Emergency Trauma Resuscitation center operates 24 hours a day, 365 days a year.</p>
+    </div>
+  </section>
+
+  <!-- HOTLINES & FORM -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <div class="card p-4 border-0 rounded-4 shadow-sm bg-primary text-white mb-4" style="background: linear-gradient(135deg, #0a3150, #088395);">
+            <h4 class="fw-bold mb-3"><i class="fa-solid fa-truck-medical text-warning me-2"></i>24x7 Emergency Contact</h4>
+            <p class="small text-white-50 mb-4">Dedicated Advanced Cardiac Life Support (ACLS) ambulances with onboard paramedics.</p>
+            <div class="fs-4 fw-extrabold text-warning mb-2">1066 / +91 1800 419 1080</div>
+            <small class="text-white-50">Direct Blood Bank Desk: +91 98765 43210</small>
+          </div>
+
+          <div class="card p-4 border rounded-4 shadow-sm">
+            <h5 class="fw-bold mb-3">Hospital Campus Address</h5>
+            <p class="small text-muted mb-3"><i class="fa-solid fa-location-dot text-primary me-2"></i> Shiva Ji Health City, Expressway Road, Sector 62, New Delhi — 110001</p>
+            <p class="small text-muted mb-0"><i class="fa-solid fa-envelope text-primary me-2"></i> info@shivajihospital.org</p>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card p-4 border-0 rounded-4 shadow-sm">
+            <h4 class="fw-bold mb-4">Send General Enquiry or Patient Feedback</h4>
+            <form onsubmit="event.preventDefault(); alert('Your message has been received by Shiva Ji Hospital Patient Relations!'); this.reset();">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Full Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Mobile Number</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Email Address</label>
+                  <input type="email" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold">Department / Subject</label>
+                  <select class="form-select">
+                    <option>General Enquiry</option>
+                    <option>Cashless Insurance & TPA</option>
+                    <option>International Patient Assistance</option>
+                    <option>Feedback / Suggestion</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label small fw-bold">Message</label>
+                  <textarea class="form-control" rows="4" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-medical-primary px-5 py-3">Send Enquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAP IFRAME -->
+      <div class="mt-5 rounded-4 overflow-hidden shadow-sm border">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14008.114827184288!2d77.361543!3d28.62892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce548cb4418d1%3A0xe54e6012e693b8e4!2sSector%2062%2C%20Noida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1718000000000!5m2!1sen!2sin" width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="hospital-footer py-4 text-center small">
+    <div class="container">© 2026 Shiva Ji Hospital Healthcare Enterprise.</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

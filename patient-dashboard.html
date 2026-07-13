@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard | Shiva Ji Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    
+    <!-- PATIENT SIDEBAR -->
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a class="d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+          <div class="hospital-logo-icon" style="width: 36px; height: 36px;"><i class="fa-solid fa-staff-snake"></i></div>
+          <span class="fw-extrabold fs-6 text-dark">SHIVA JI PORTAL</span>
+        </a>
+        <button class="btn btn-sm d-lg-none" id="sidebarToggle"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-nav-title">PATIENT MENU</div>
+        <a href="#overviewSection" class="sidebar-link active"><i class="fa-solid fa-house-medical"></i> Overview</a>
+        <a href="#appointmentsSection" class="sidebar-link"><i class="fa-solid fa-calendar-check"></i> My Appointments</a>
+        <a href="#reportsSection" class="sidebar-link"><i class="fa-solid fa-file-medical"></i> Lab & Radiology Reports</a>
+        <a href="#prescriptionsSection" class="sidebar-link"><i class="fa-solid fa-prescription"></i> E-Prescriptions</a>
+        <a href="#paymentsSection" class="sidebar-link"><i class="fa-solid fa-file-invoice-dollar"></i> Payment History</a>
+
+        <div class="sidebar-nav-title">SHORTCUTS</div>
+        <a href="appointment.html" class="sidebar-link text-primary fw-bold"><i class="fa-solid fa-plus-circle"></i> Book New Slot</a>
+        <a href="packages.html" class="sidebar-link"><i class="fa-solid fa-notes-medical"></i> Master Checkups</a>
+        <a href="admin/dashboard.html" class="sidebar-link text-warning"><i class="fa-solid fa-shield-halved"></i> Admin Panel Demo</a>
+
+        <div class="mt-auto pt-4">
+          <a href="login.html" class="sidebar-link text-danger"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- MAIN PORTAL AREA -->
+    <div class="dashboard-main">
+      
+      <!-- TOP NAV -->
+      <div class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn btn-outline-secondary btn-sm d-lg-none" id="sidebarToggleMobile"><i class="fa-solid fa-bars"></i></button>
+          <div>
+            <h5 class="fw-bold mb-0">Patient Health Dashboard</h5>
+            <small class="text-muted">UHID: <strong>SJH-2026-94812</strong> | Patient: Arvind K. Sharma (42 Yrs / M)</small>
+          </div>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn btn-outline-secondary rounded-circle" id="themeToggleBtn"><i class="fa-solid fa-moon text-primary"></i></button>
+          <div class="d-flex align-items-center gap-2">
+            <div class="avatar bg-primary text-white rounded-circle p-2 px-3 fw-bold">A</div>
+            <span class="fw-bold d-none d-md-inline">Arvind Sharma</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="dashboard-content">
+
+        <!-- HEALTH VITALS ROW -->
+        <section id="overviewSection" class="mb-5">
+          <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+              <div class="dashboard-widget">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div>
+                    <small class="text-muted text-uppercase fw-bold">Blood Pressure</small>
+                    <h3 class="fw-bold mb-0 mt-1">120/80 <span class="fs-6 text-muted">mmHg</span></h3>
+                  </div>
+                  <div class="widget-icon bg-success bg-opacity-10 text-success"><i class="fa-solid fa-heart-pulse"></i></div>
+                </div>
+                <span class="badge bg-success bg-opacity-10 text-success">Optimal — Last Checked 2 days ago</span>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="dashboard-widget">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div>
+                    <small class="text-muted text-uppercase fw-bold">Resting Heart Rate</small>
+                    <h3 class="fw-bold mb-0 mt-1">72 <span class="fs-6 text-muted">bpm</span></h3>
+                  </div>
+                  <div class="widget-icon bg-primary bg-opacity-10 text-primary"><i class="fa-solid fa-wave-square"></i></div>
+                </div>
+                <span class="badge bg-primary bg-opacity-10 text-primary">Normal Rhythm</span>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="dashboard-widget">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div>
+                    <small class="text-muted text-uppercase fw-bold">Blood Sugar (Fasting)</small>
+                    <h3 class="fw-bold mb-0 mt-1">94 <span class="fs-6 text-muted">mg/dL</span></h3>
+                  </div>
+                  <div class="widget-icon bg-info bg-opacity-10 text-info"><i class="fa-solid fa-droplet"></i></div>
+                </div>
+                <span class="badge bg-info bg-opacity-10 text-info">In Reference Range</span>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="dashboard-widget">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div>
+                    <small class="text-muted text-uppercase fw-bold">Next Follow-Up</small>
+                    <h4 class="fw-bold mb-0 mt-1 text-primary">15 July 2026</h4>
+                  </div>
+                  <div class="widget-icon bg-warning bg-opacity-10 text-warning"><i class="fa-solid fa-calendar-check"></i></div>
+                </div>
+                <small class="text-muted">Dr. Rajeshwar Prasad Shiva (10:15 AM)</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- UPCOMING APPOINTMENT & HEALTH TIPS -->
+        <div class="row g-4 mb-5" id="appointmentsSection">
+          <div class="col-lg-8">
+            <div class="card border-0 rounded-4 shadow-sm p-4 h-100">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5 class="fw-bold mb-0"><i class="fa-solid fa-calendar-days text-primary me-2"></i>My Appointments Queue</h5>
+                <a href="appointment.html" class="btn btn-sm btn-medical-primary"><i class="fa-solid fa-plus me-1"></i>Book New Appointment</a>
+              </div>
+
+              <!-- Upcoming ticket card -->
+              <div class="card border border-2 border-primary rounded-4 p-4 mb-3 bg-subtle">
+                <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 border-bottom mb-3">
+                  <div>
+                    <span class="status-badge status-confirmed mb-1">CONFIRMED OPD SLOT</span>
+                    <h6 class="fw-bold mb-0">Interventional Cardiology — Consultation</h6>
+                  </div>
+                  <div class="text-end">
+                    <span class="fw-bold text-primary">Token # SJH-849201</span>
+                  </div>
+                </div>
+
+                <div class="row g-3 align-items-center">
+                  <div class="col-md-5">
+                    <small class="text-muted d-block">Doctor</small>
+                    <strong class="text-dark">Dr. Rajeshwar Prasad Shiva</strong>
+                    <small class="text-muted d-block">Director Cardiology</small>
+                  </div>
+                  <div class="col-md-4">
+                    <small class="text-muted d-block">Date & Time</small>
+                    <strong class="text-primary">Wednesday, 15 Jul 2026</strong>
+                    <small class="text-muted d-block">10:15 AM (Morning Slot)</small>
+                  </div>
+                  <div class="col-md-3 text-end">
+                    <button class="btn btn-sm btn-outline-medical w-100" onclick="alert('Digital Consultation QR & Token Downloaded!')">
+                      <i class="fa-solid fa-download me-1"></i>Token Slip
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Past Appointment -->
+              <div class="card border rounded-4 p-3 mb-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <span class="badge bg-secondary mb-1">COMPLETED</span>
+                    <h6 class="fw-bold mb-0">Treadmill Stress Test (TMT) & 2D Echo</h6>
+                    <small class="text-muted">12 June 2026 — Dr. Meenakshi Sundaram</small>
+                  </div>
+                  <a href="#reportsSection" class="btn btn-sm btn-outline-secondary">View Report</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HEALTH TIPS -->
+          <div class="col-lg-4">
+            <div class="card border-0 rounded-4 shadow-sm p-4 h-100 bg-primary text-white" style="background: linear-gradient(135deg, #0a3150, #088395);">
+              <span class="badge bg-warning text-dark align-self-start mb-3">PERSONALIZED HEALTH TIPS</span>
+              <h4 class="fw-bold">Maintain Heart-Healthy Cardio Routine</h4>
+              <p class="small text-white-50 mb-4">
+                Based on your recent lipid profile screening, our preventive cardiology dietician recommends 30 minutes of brisk walking 5 days a week and reducing daily sodium intake below 2,000 mg.
+              </p>
+              <div class="mt-auto">
+                <a href="blog-details.html" class="btn btn-light text-primary fw-bold w-100 rounded-pill">Read Cardiac Diet Guide</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAB & RADIOLOGY REPORTS -->
+        <section id="reportsSection" class="mb-5">
+          <div class="card border-0 rounded-4 shadow-sm p-4">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h5 class="fw-bold mb-0"><i class="fa-solid fa-file-medical text-primary me-2"></i>Medical & Diagnostics Reports</h5>
+              <span class="badge bg-light text-dark">NABL Accredited Diagnostics</span>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table table-luxury">
+                <thead>
+                  <tr>
+                    <th>Report ID</th>
+                    <th>Test / Procedure Name</th>
+                    <th>Ordered By</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong class="text-primary">LAB-2026-091</strong></td>
+                    <td>Complete Lipid Profile & HbA1c</td>
+                    <td>Dr. Rajeshwar Prasad Shiva</td>
+                    <td>12 Jun 2026</td>
+                    <td><span class="status-badge status-confirmed">Verified Normal</span></td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-medical" onclick="alert('Downloading Diagnostic Lab Report PDF...')"><i class="fa-solid fa-file-pdf me-1"></i>Download PDF</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong class="text-primary">RAD-2026-044</strong></td>
+                    <td>2D Color Doppler Echocardiography</td>
+                    <td>Dr. Rajeshwar Prasad Shiva</td>
+                    <td>12 Jun 2026</td>
+                    <td><span class="status-badge status-confirmed">LVEF 62% (Normal)</span></td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-medical" onclick="alert('Downloading Echo Imaging Summary PDF...')"><i class="fa-solid fa-file-pdf me-1"></i>Download PDF</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong class="text-primary">LAB-2026-012</strong></td>
+                    <td>Comprehensive Renal Function Panel</td>
+                    <td>Dr. Karthik Deshpande</td>
+                    <td>15 Feb 2026</td>
+                    <td><span class="status-badge status-confirmed">Normal Creatinine</span></td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-medical" onclick="alert('Downloading Renal Panel PDF...')"><i class="fa-solid fa-file-pdf me-1"></i>Download PDF</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- E-PRESCRIPTIONS & PAYMENT HISTORY -->
+        <div class="row g-4" id="prescriptionsSection">
+          <div class="col-lg-6">
+            <div class="card border-0 rounded-4 shadow-sm p-4 h-100">
+              <h5 class="fw-bold mb-3"><i class="fa-solid fa-prescription text-primary me-2"></i>Active E-Prescriptions</h5>
+              <div class="list-group list-group-flush">
+                <div class="list-group-item py-3">
+                  <div class="d-flex justify-content-between">
+                    <strong class="text-dark">Tab. Rosuvastatin 10mg</strong>
+                    <span class="badge bg-success">Active (Once Daily at Night)</span>
+                  </div>
+                  <small class="text-muted">Prescribed by Dr. Rajeshwar Prasad Shiva | Duration: 90 Days</small>
+                </div>
+                <div class="list-group-item py-3">
+                  <div class="d-flex justify-content-between">
+                    <strong class="text-dark">Cap. Omega-3 Fish Oil 1000mg</strong>
+                    <span class="badge bg-success">Active (After Breakfast)</span>
+                  </div>
+                  <small class="text-muted">Prescribed by Dr. Meenakshi Sundaram | Duration: 60 Days</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment History -->
+          <div class="col-lg-6" id="paymentsSection">
+            <div class="card border-0 rounded-4 shadow-sm p-4 h-100">
+              <h5 class="fw-bold mb-3"><i class="fa-solid fa-receipt text-primary me-2"></i>Billing & Insurance Invoices</h5>
+              <div class="list-group list-group-flush">
+                <div class="list-group-item py-3 d-flex justify-content-between align-items-center">
+                  <div>
+                    <strong class="d-block">OPD Cardiology Consultation</strong>
+                    <small class="text-muted">INV-8419 | Paid via Cashless TPA</small>
+                  </div>
+                  <div class="text-end">
+                    <span class="fw-bold text-dark d-block">₹1,500</span>
+                    <button class="btn btn-sm btn-link p-0 text-primary" onclick="alert('Invoice Receipt Downloaded')">Receipt</button>
+                  </div>
+                </div>
+                <div class="list-group-item py-3 d-flex justify-content-between align-items-center">
+                  <div>
+                    <strong class="d-block">Comprehensive Diagnostic Panel</strong>
+                    <small class="text-muted">INV-8302 | Paid via Credit Card</small>
+                  </div>
+                  <div class="text-end">
+                    <span class="fw-bold text-dark d-block">₹4,999</span>
+                    <button class="btn btn-sm btn-link p-0 text-primary" onclick="alert('Invoice Receipt Downloaded')">Receipt</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

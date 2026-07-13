@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Management | Shiva Ji Hospital Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a class="d-flex align-items-center gap-2 text-decoration-none" href="../index.html">
+          <div class="hospital-logo-icon" style="width: 36px; height: 36px;"><i class="fa-solid fa-staff-snake"></i></div>
+          <span class="fw-extrabold fs-6 text-dark">SHIVA JI ADMIN</span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-nav-title">MANAGEMENT DESK</div>
+        <a href="dashboard.html" class="sidebar-link"><i class="fa-solid fa-gauge-high"></i> Dashboard Overview</a>
+        <a href="doctors.html" class="sidebar-link active"><i class="fa-solid fa-user-doctor"></i> Doctor Management</a>
+        <a href="patients.html" class="sidebar-link"><i class="fa-solid fa-bed-pulse"></i> Patient Management</a>
+        <a href="appointments.html" class="sidebar-link"><i class="fa-solid fa-calendar-check"></i> Appointment Queue</a>
+        <a href="departments.html" class="sidebar-link"><i class="fa-solid fa-hospital"></i> Department Inventory</a>
+
+        <div class="sidebar-nav-title">SHORTCUTS</div>
+        <a href="cms.html" class="sidebar-link"><i class="fa-solid fa-pen-to-square"></i> CMS Page Editor</a>
+        <a href="analytics.html" class="sidebar-link"><i class="fa-solid fa-chart-pie"></i> Analytics & BI</a>
+        <a href="../index.html" class="sidebar-link text-primary mt-3"><i class="fa-solid fa-globe"></i> View Website</a>
+      </nav>
+    </aside>
+
+    <div class="dashboard-main">
+      <div class="dashboard-topbar">
+        <div>
+          <h5 class="fw-bold mb-0">Doctor Management Roster</h5>
+          <small class="text-muted">Manage 150+ super specialists, OPD schedules, consultation fees & availability</small>
+        </div>
+        <button class="btn btn-medical-primary" data-bs-toggle="modal" data-bs-target="#addDoctorModal">
+          <i class="fa-solid fa-user-plus me-2"></i>Add New Doctor
+        </button>
+      </div>
+
+      <div class="dashboard-content">
+        <div class="card border-0 rounded-4 shadow-sm p-4">
+          
+          <div class="row g-3 mb-4">
+            <div class="col-md-5">
+              <input type="text" id="tableSearchInput" class="form-control bg-light" placeholder="Search by doctor name or specialty...">
+            </div>
+            <div class="col-md-3">
+              <select class="form-select bg-light">
+                <option>All Specialities</option>
+                <option>Cardiology</option>
+                <option>Oncology</option>
+                <option>Robotic Surgery</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-luxury table-searchable">
+              <thead>
+                <tr>
+                  <th>Doctor ID</th>
+                  <th>Name & Profile</th>
+                  <th>Speciality Department</th>
+                  <th>OPD Timings</th>
+                  <th>Consultation Fee</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong class="text-primary">DOC-101</strong></td>
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=100&q=80" class="rounded-circle" style="width:40px; height:40px; object-fit:cover;">
+                      <div>
+                        <strong class="d-block">Dr. Rajeshwar Prasad Shiva</strong>
+                        <small class="text-muted">Director Cardiology</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Cardiology</td>
+                  <td>Mon-Sat (09:30 AM - 01:00 PM)</td>
+                  <td class="fw-bold text-success">₹1,500</td>
+                  <td><span class="status-badge status-confirmed">Available</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-outline-primary me-1" onclick="alert('Editing Dr. Shiva Schedule...')"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn btn-sm btn-outline-danger btn-delete-demo"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong class="text-primary">DOC-102</strong></td>
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=100&q=80" class="rounded-circle" style="width:40px; height:40px; object-fit:cover;">
+                      <div>
+                        <strong class="d-block">Dr. Meenakshi Sundaram</strong>
+                        <small class="text-muted">Sr. Electrophysiologist</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Cardiology</td>
+                  <td>Mon-Fri (02:00 PM - 06:00 PM)</td>
+                  <td class="fw-bold text-success">₹1,200</td>
+                  <td><span class="status-badge status-confirmed">Available</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-outline-primary me-1"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn btn-sm btn-outline-danger btn-delete-demo"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong class="text-primary">DOC-103</strong></td>
+                  <td>
+                    <div class="d-flex align-items-center gap-2">
+                      <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=100&q=80" class="rounded-circle" style="width:40px; height:40px; object-fit:cover;">
+                      <div>
+                        <strong class="d-block">Dr. Vikramaditya Sinha</strong>
+                        <small class="text-muted">Chairman Oncology</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>Oncology</td>
+                  <td>Mon-Sat (10:00 AM - 04:00 PM)</td>
+                  <td class="fw-bold text-success">₹1,800</td>
+                  <td><span class="status-badge status-confirmed">Available</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-outline-primary me-1"><i class="fa-solid fa-pen"></i></button>
+                    <button class="btn btn-sm btn-outline-danger btn-delete-demo"><i class="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD DOCTOR MODAL -->
+  <div class="modal fade" id="addDoctorModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 p-4 shadow-lg">
+        <div class="modal-header border-0">
+          <h5 class="fw-bold">Add New Doctor to Roster</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <form id="addDoctorForm">
+          <div class="modal-body">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Doctor Full Name *</label>
+                <input type="text" id="newDocName" class="form-control" placeholder="Dr. Name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Speciality Department *</label>
+                <select id="newDocDept" class="form-select">
+                  <option>Cardiology</option>
+                  <option>Oncology</option>
+                  <option>Robotic Surgery</option>
+                  <option>Orthopedics</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">OPD Consultation Fee (₹)</label>
+                <input type="text" class="form-control" value="₹1,200">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Experience (Years)</label>
+                <input type="text" class="form-control" value="15+ Yrs">
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer border-0">
+            <button type="submit" class="btn btn-medical-primary px-5">Add Doctor</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

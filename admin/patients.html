@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Directory & Medical Records | Shiva Ji Hospital Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a class="d-flex align-items-center gap-2 text-decoration-none" href="../index.html">
+          <div class="hospital-logo-icon" style="width: 36px; height: 36px;"><i class="fa-solid fa-staff-snake"></i></div>
+          <span class="fw-extrabold fs-6 text-dark">SHIVA JI ADMIN</span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-nav-title">MANAGEMENT DESK</div>
+        <a href="dashboard.html" class="sidebar-link"><i class="fa-solid fa-gauge-high"></i> Dashboard Overview</a>
+        <a href="doctors.html" class="sidebar-link"><i class="fa-solid fa-user-doctor"></i> Doctor Management</a>
+        <a href="patients.html" class="sidebar-link active"><i class="fa-solid fa-bed-pulse"></i> Patient Management</a>
+        <a href="appointments.html" class="sidebar-link"><i class="fa-solid fa-calendar-check"></i> Appointment Queue</a>
+        <a href="departments.html" class="sidebar-link"><i class="fa-solid fa-hospital"></i> Department Inventory</a>
+
+        <div class="sidebar-nav-title">SHORTCUTS</div>
+        <a href="analytics.html" class="sidebar-link"><i class="fa-solid fa-chart-pie"></i> Analytics & BI</a>
+        <a href="../index.html" class="sidebar-link text-primary mt-3"><i class="fa-solid fa-globe"></i> View Website</a>
+      </nav>
+    </aside>
+
+    <div class="dashboard-main">
+      <div class="dashboard-topbar">
+        <div>
+          <h5 class="fw-bold mb-0">Patient Directory & Medical Timeline</h5>
+          <small class="text-muted">Search UHID, clinical diagnosis, and admission status</small>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+        <div class="card border-0 rounded-4 shadow-sm p-4">
+          <div class="row g-3 mb-4">
+            <div class="col-md-5">
+              <input type="text" id="tableSearchInput" class="form-control bg-light" placeholder="Search Patient UHID or Name...">
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-luxury table-searchable">
+              <thead>
+                <tr>
+                  <th>UHID</th>
+                  <th>Patient Name & Age</th>
+                  <th>Primary Diagnosis</th>
+                  <th>Consulting Doctor</th>
+                  <th>Status</th>
+                  <th>Medical Timeline</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong class="text-primary">SJH-94812</strong></td>
+                  <td>Arvind K. Sharma (42 Yrs / M)</td>
+                  <td>Coronary Artery Disease (CAD)</td>
+                  <td>Dr. R. P. Shiva</td>
+                  <td><span class="status-badge status-confirmed">OPD Stable</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-outline-medical" onclick="alert('Medical History: TMT Positive -> Angiogram Scheduled 15 July')">View Timeline</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong class="text-primary">SJH-94801</strong></td>
+                  <td>Sunita Devi (64 Yrs / F)</td>
+                  <td>Osteoarthritis (Post Robotic Knee)</td>
+                  <td>Dr. Arvind Mahajan</td>
+                  <td><span class="status-badge status-confirmed">Discharged</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-outline-medical" onclick="alert('Medical History: Robotic Knee Surgery Successful -> Physiotherapy Day 14')">View Timeline</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

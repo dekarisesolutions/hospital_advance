@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers & Medical Opportunities | Shiva Ji Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+          <div class="hospital-logo-icon"><i class="fa-solid fa-staff-snake"></i></div>
+          <div>
+            <div class="hospital-name">SHIVA JI HOSPITAL</div>
+            <div class="hospital-tagline">Careers & Talent</div>
+          </div>
+        </a>
+        <a href="index.html" class="btn btn-outline-medical btn-sm">Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="py-5 bg-subtle text-center">
+    <div class="container py-3">
+      <h1 class="display-5 fw-extrabold mb-3">Join Our Clinical Leadership Team</h1>
+      <p class="text-muted max-w-2xl mx-auto">We are looking for passionate doctors, critical care nurses, biomedical engineers, and patient coordinators.</p>
+    </div>
+  </section>
+
+  <!-- OPEN POSITIONS -->
+  <section class="py-5">
+    <div class="container">
+      <h3 class="fw-bold mb-4">Current Open Positions</h3>
+      <div class="list-group list-group-flush border rounded-4 shadow-sm">
+        
+        <div class="list-group-item p-4 d-flex flex-wrap justify-content-between align-items-center">
+          <div>
+            <span class="badge bg-primary mb-2">Cardiology</span>
+            <h5 class="fw-bold mb-1">Senior Resident — Interventional Cardiology</h5>
+            <small class="text-muted">DM / DNB Cardiology | Full-time | New Delhi</small>
+          </div>
+          <button class="btn btn-medical-primary btn-sm px-4" data-bs-toggle="modal" data-bs-target="#applyModal">Apply Now</button>
+        </div>
+
+        <div class="list-group-item p-4 d-flex flex-wrap justify-content-between align-items-center">
+          <div>
+            <span class="badge bg-success mb-2">Nursing & Critical Care</span>
+            <h5 class="fw-bold mb-1">ICU Nursing Superintendent (Level-3 NICU/ICU)</h5>
+            <small class="text-muted">B.Sc / M.Sc Nursing (8+ Yrs Exp) | Full-time | New Delhi</small>
+          </div>
+          <button class="btn btn-medical-primary btn-sm px-4" data-bs-toggle="modal" data-bs-target="#applyModal">Apply Now</button>
+        </div>
+
+        <div class="list-group-item p-4 d-flex flex-wrap justify-content-between align-items-center">
+          <div>
+            <span class="badge bg-info mb-2">Biomedical & Tech</span>
+            <h5 class="fw-bold mb-1">Senior Robotic Surgical Suite Engineer</h5>
+            <small class="text-muted">B.Tech Biomedical Engineering | Full-time | New Delhi</small>
+          </div>
+          <button class="btn btn-medical-primary btn-sm px-4" data-bs-toggle="modal" data-bs-target="#applyModal">Apply Now</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLY MODAL -->
+  <div class="modal fade" id="applyModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 p-3 shadow-lg">
+        <div class="modal-header border-0">
+          <h5 class="fw-bold">Submit Job Application</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('Application & Resume submitted to Shiva Ji HR Portal!'); bootstrap.Modal.getInstance(document.getElementById('applyModal')).hide();">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Full Name</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Email Address</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Upload Resume / CV (.PDF)</label>
+              <input type="file" class="form-control">
+            </div>
+          </div>
+          <div class="modal-footer border-0">
+            <button type="submit" class="btn btn-medical-primary w-100 py-2">Submit Application</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="hospital-footer py-4 text-center small">
+    <div class="container">© 2026 Shiva Ji Hospital Healthcare Enterprise.</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
